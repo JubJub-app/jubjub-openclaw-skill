@@ -1,7 +1,7 @@
 ---
 name: jubjub
 description: Media ownership and payment infrastructure over MCP. Publish a video to TikTok, Instagram, YouTube, Facebook, LinkedIn, Vimeo, Vimeo OTT, Mux and Farcaster in one launch, get an on-chain ownership record when it goes out, and search or buy media metadata per use over x402 or MPP.
-version: 1.3.0
+version: 1.3.1
 metadata:
   clawdbot:
     emoji: "🎬"
